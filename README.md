@@ -1,11 +1,13 @@
-# Ajolopeso contract metadata
+# Ajolopeso token metadata
 
-This repository contains a metadata JSON file with a display name, ticker, decimals, and icon. The current file identifies itself as **AjoloPeso (AJOL)** with 18 decimals.
+This repository contains a small JSON record used to display a project name, ticker, decimal places and icon. Its current entry is **AjoloPeso (AJOL)** with 18 decimals.
 
-The file does not specify a blockchain network or contract address. It therefore does not identify or verify a deployed token by itself. Ajolopeso's current planned token is **AJOP**, which was not deployed as of 13 December 2026. Do not attach this metadata to an AJOP listing or treat it as canonical production metadata until the network, contract address, and format are confirmed against the deployed contract.
+This file is display information only. It does not contain a network name or token contract address, so it does not identify a deployed token. It is also separate from the proposed **AJOP** token in the current Ajolopeso project. Do not use this file to represent AJOP or attach it to an AJOP listing.
 
-Created by [José Roberto de la Vega Arvizu](https://presencia-online-jr-google.sunsetgull22.chatgpt.site/autor/jose-roberto-de-la-vega-arvizu/).
+A token contract is the on-chain program that defines how a token works; its contract address is the public identifier used to find it on a specific network. If AJOP is deployed, its approved metadata should be matched to that exact network and address.
+
+Ajolopeso is a decentralized project created and operated by **José Roberto de la Vega Arvizu**. Once a production contract is deployed, anyone can inspect its published code and public transactions. Public visibility does not guarantee a token's price, backing, redemption, availability or future use.
 
 - [Ajolopeso project and current product status](https://ajolopeso-proyecto.sunsetgull22.chatgpt.site/)
-- [Ajolopeso contract and product source](https://github.com/Rocket-Harbor-420/Ajolopeso)
+- [Main Ajolopeso source repository](https://github.com/Rocket-Harbor-420/Ajolopeso)
 - [AJOP launch roadmap](https://ajolopeso-proyecto.sunsetgull22.chatgpt.site/ruta.html)
