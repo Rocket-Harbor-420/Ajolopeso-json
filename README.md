@@ -9,6 +9,7 @@ A token contract is the program that applies a token’s rules on a blockchain. 
 Ajolopeso is a decentralized project created and operated by **José Roberto de la Vega Arvizu**. After a production contract is published, anyone can view its source code and public transactions, follow activity and share feedback with the community.
 
 - [Ajolopeso project and current product status](https://ajolopeso-proyecto.sunsetgull22.chatgpt.site/)
-- [Main Ajolopeso source repository](https://github.com/Rocket-Harbor-420/Ajolopeso)
-- [AJOP launch roadmap](https://ajolopeso-proyecto.sunsetgull22.chatgpt.site/ruta.html)
+- [Ajolopeso contract and product source](https://github.com/Rocket-Harbor-420/Ajolopeso)
+- [AJOP launch roadmap](https://ajolopeso-proyecto.sunsetgull22.chatgpt.site/ruta.html) — the public plan for the product, token rules and production rollout.
+- [Merchant payment review service](https://ajolopeso-proyecto.sunsetgull22.chatgpt.site/piloto.html)
 - [Support Ajolopeso’s development](https://ajolopeso-proyecto.sunsetgull22.chatgpt.site/en.html#apoyo) — voluntary BTC on Bitcoin or native ETH/USDC on Base; this support page does not offer tokens or investment rights.
