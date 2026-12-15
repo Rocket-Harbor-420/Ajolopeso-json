@@ -11,5 +11,6 @@ Ajolopeso is a decentralized project created and operated by **José Roberto de 
 - [Ajolopeso project and current product status](https://ajolopeso-proyecto.sunsetgull22.chatgpt.site/)
 - [Ajolopeso contract and product source](https://github.com/Rocket-Harbor-420/Ajolopeso)
 - [AJOP launch roadmap](https://ajolopeso-proyecto.sunsetgull22.chatgpt.site/ruta.html) — the public plan for the product, token rules and production rollout.
+- [AJOP launch guide](https://ajolopeso-proyecto.sunsetgull22.chatgpt.site/ajop-launch.html) — explains the prepared Base contract, its distribution rules and the decisions still needed before launch. The AJOL display entry in this repository remains separate.
 - [Merchant payment review service](https://ajolopeso-proyecto.sunsetgull22.chatgpt.site/piloto.html)
 - [Support Ajolopeso’s development](https://ajolopeso-proyecto.sunsetgull22.chatgpt.site/en.html#apoyo) — voluntary BTC on Bitcoin or native ETH/USDC on Base; this support page does not offer tokens or investment rights.
